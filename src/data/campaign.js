@@ -5,5 +5,5 @@ export const campaign = {
   institution: "Casa dos Pobres de Nova Friburgo",
   itemLabel: "panetones",
   goal: 200,
-  reached:80, // atualizar conforme as doações
+  reached:150, // atualizar conforme as doações
 };
